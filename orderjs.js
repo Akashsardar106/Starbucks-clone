@@ -6,7 +6,7 @@ const products = {
     {
       name: 'Frappuccino',
       price: 5.45,
-      img: 'Frappuccino.png',
+      img: 'assets/images/Frappuccino.png',
     },
     { name: 'Masala Chai', price: 4.25, img: 'assets/images/masalachai.png' },
     {
