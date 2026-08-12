@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script
+      src="https://kit.fontawesome.com/da68860664.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="starbucks.css" />
+    <link rel="stylesheet" href="menu.css" />
+    <link rel="shortcut icon" href="assets/images/starbucks-logo.png" type="image/x-icon" />
+
+    <title>Menu | Starbucks</title>
+  </head>
+  <body>
+    <div class="navbar1">
+      <nav>
+        <img class="star" src="assets/images/starbucks-logo.png" alt="Starbucks logo" />
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active">Menu</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="pay.html">Pay</a></li>
+          <li><a href="store.html">Store</a></li>
+        </ul>
+        <form role="search" aria-label="Site search">
+          <input type="search" placeholder="looking for something..?" />
+          <button type="submit">search</button>
+        </form>
+        <div class="user">
+          <i class="fa-regular fa-user fa-2x"></i>
+        </div>
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <i class="fa-solid fa-bars fa-2x"></i>
+        </button>
+      </nav>
+    </div>
+
+    <div class="menu-hero">
+      <h1>Our Menu</h1>
+      <p>Handcrafted drinks, delicious food &amp; more — made to order.</p>
+    </div>
+
+    <div class="menu-layout">
+      <!-- SIDEBAR -->
+      <aside class="menu-sidebar" id="menuSidebar">
+        <h2 class="sidebar-title">Menu Categories</h2>
+        <ul class="category-list">
+          <li data-cat="all" class="cat-item active">All</li>
+          <li data-cat="hot" class="cat-item">Hot Coffee &amp; Espresso</li>
+          <li data-cat="cold" class="cat-item">Cold Coffee &amp; Espresso</li>
+          <li data-cat="chai" class="cat-item">Chai &amp; Tea</li>
+          <li data-cat="trending" class="cat-item">Trending</li>
+          <li data-cat="bakery" class="cat-item">Bakery</li>
+          <li data-cat="breakfast" class="cat-item">Breakfast</li>
+          <li data-cat="merch" class="cat-item">Merchandise</li>
+          <li data-cat="ready" class="cat-item">Ready to Eat</li>
+        </ul>
+      </aside>
+
+      <!-- PRODUCT GRID -->
+      <main class="menu-products">
+        <div class="product-grid" id="productGrid">
+          <!-- HOT COFFEE & ESPRESSO -->
+          <div class="product-card" data-cat="hot">
+            <img
+              src="assets/images/imgi_6_CaffeAmericano.jpg"
+              alt="Caffè Americano"
+            />
+            <h3>Caffè Americano</h3>
+            <p>Rich espresso shots topped with hot water.</p>
+            <span class="price">$3.25</span>
+          </div>
+          <div class="product-card" data-cat="hot">
+            <img
+              src="assets/images/imgi_10_CaffeLattewProtein.jpg"
+              alt="Caffè Latte"
+            />
+            <h3>Caffè Latte</h3>
+            <p>Espresso with steamed milk.</p>
+            <span class="price">$4.25</span>
+          </div>
+          <div class="product-card" data-cat="hot">
+            <img
+              src="assets/images/imgi_11_CaramelProteinLatte.jpg"
+              alt="Caramel Protein Latte"
+            />
+            <h3>Caramel Protein Latte</h3>
+            <p>Latte with caramel &amp; protein boost.</p>
+            <span class="price">$5.25</span>
+          </div>
+          <div class="product-card" data-cat="hot">
+            <img
+              src="assets/images/imgi_18_SBX20190617_EspressoMacchiato.jpg"
+              alt="Espresso Macchiato"
+            />
+            <h3>Espresso Macchiato</h3>
+            <p>Espresso with a dollop of foam.</p>
+            <span class="price">$3.75</span>
+          </div>
+          <div class="product-card" data-cat="hot">
+            <img
+              src="assets/images/imgi_22_PistachioCortado.jpg"
+              alt="Pistachio Cortado"
+            />
+            <h3>Pistachio Cortado</h3>
+            <p>Espresso with pistachio &amp; steamed milk.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="hot">
+            <img
+              src="assets/images/imgi_23_BrownSugarOatmilkCortado.jpg"
+              alt="Brown Sugar Oatmilk Cortado"
+            />
+            <h3>Brown Sugar Oatmilk Cortado</h3>
+            <p>Espresso with brown sugar &amp; oatmilk.</p>
+            <span class="price">$5.75</span>
+          </div>
+
+          <!-- COLD COFFEE & ESPRESSO -->
+          <div class="product-card" data-cat="cold">
+            <img
+              src="assets/images/imgi_21_IcedHazelnutOatmilkShakenEspresso.jpg"
+              alt="Iced Hazelnut Oatmilk Shaken Espresso"
+            />
+            <h3>Iced Hazelnut Oatmilk Shaken Espresso</h3>
+            <p>Shaken espresso, hazelnut &amp; oatmilk.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="cold">
+            <img
+              src="assets/images/imgi_25_IcedLavenderOatmilkLatte.jpg"
+              alt="Iced Lavender Oatmilk Latte"
+            />
+            <h3>Iced Lavender Oatmilk Latte</h3>
+            <p>Iced latte with lavender &amp; oatmilk.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="cold">
+            <img
+              src="assets/images/imgi_27_IcedSugarFreeCaramelProteinLatte.jpg"
+              alt="Iced Sugar-Free Caramel Protein Latte"
+            />
+            <h3>Iced Sugar-Free Caramel Protein Latte</h3>
+            <p>Sugar-free caramel latte with protein.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="cold">
+            <img
+              src="assets/images/imgi_29_IcedBlondeVanillaLatte.jpg"
+              alt="Iced Blonde Vanilla Latte"
+            />
+            <h3>Iced Blonde Vanilla Latte</h3>
+            <p>Iced latte with blonde vanilla.</p>
+            <span class="price">$5.25</span>
+          </div>
+          <div class="product-card" data-cat="cold">
+            <img
+              src="Cold Coffee & Espresso_ Starbucks Coffee Company/imgi_32_DubaiMocha1.jpg"
+              alt="Dubai Mocha"
+            />
+            <h3>Dubai Mocha</h3>
+            <p>Rich mocha inspired by Dubai.</p>
+            <span class="price">$5.95</span>
+          </div>
+          <div class="product-card" data-cat="cold">
+            <img
+              src="assets/images/imgi_34_IcedCaramelMacchiato.jpg"
+              alt="Iced Caramel Macchiato"
+            />
+            <h3>Iced Caramel Macchiato</h3>
+            <p>Espresso, milk, caramel drizzle over ice.</p>
+            <span class="price">$5.45</span>
+          </div>
+
+          <!-- CHAI & TEA -->
+          <div class="product-card" data-cat="chai">
+            <img
+              src="assets/images/imgi_4_IcedOrangeCreamChai.jpg"
+              alt="Iced Orange Cream Chai"
+            />
+            <h3>Iced Orange Cream Chai</h3>
+            <p>Chai with orange cream over ice.</p>
+            <span class="price">$5.25</span>
+          </div>
+          <div class="product-card" data-cat="chai">
+            <img
+              src="assets/images/imgi_7_IcedChaiTeaLatteLavenderCreamColdFoam.jpg"
+              alt="Iced Chai Tea Latte"
+            />
+            <h3>Iced Chai Tea Latte</h3>
+            <p>Chai tea latte with lavender cold foam.</p>
+            <span class="price">$5.25</span>
+          </div>
+
+          <!-- TRENDING -->
+          <div class="product-card" data-cat="trending">
+            <img
+              src="assets/images/imgi_1_IcedOrangeCreamColdBrew.jpg"
+              alt="Iced Orange Cream Cold Brew"
+            />
+            <h3>Iced Orange Cream Cold Brew</h3>
+            <p>Cold brew with orange cream.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="trending">
+            <img
+              src="assets/images/imgi_3_IcedOrangeCreamMatcha.jpg"
+              alt="Iced Orange Cream Matcha"
+            />
+            <h3>Iced Orange Cream Matcha</h3>
+            <p>Matcha with orange cream.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="trending">
+            <img
+              src="assets/images/imgi_4_PassionfruitGuavaLemonadeRefresherPearls.jpg"
+              alt="Passionfruit Guava Lemonade"
+            />
+            <h3>Passionfruit Guava Lemonade Refresher</h3>
+            <p>Refresher with pearls.</p>
+            <span class="price">$5.45</span>
+          </div>
+          <div class="product-card" data-cat="trending">
+            <img
+              src="assets/images/imgi_5_IslandColadaPearls.jpg"
+              alt="Island Colada Pearls"
+            />
+            <h3>Island Colada Pearls</h3>
+            <p>Tropical colada with pearls.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="trending">
+            <img
+              src="assets/images/imgi_6_BlendedPassionfruitGuavaLemonade.jpg"
+              alt="Blended Passionfruit Guava Lemonade"
+            />
+            <h3>Blended Passionfruit Guava Lemonade</h3>
+            <p>Blended refresher with lemonade.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="trending">
+            <img
+              src="assets/images/imgi_7_BlendedPinkDrink.jpg"
+              alt="Blended Pink Drink"
+            />
+            <h3>Blended Pink Drink</h3>
+            <p>Icy pink strawberry refresher.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="trending">
+            <img
+              src="Trending_ Starbucks Coffee Company/imgi_8_TropicalButterflyLemonadeRefresher.jpg"
+              alt="Tropical Butterfly Lemonade"
+            />
+            <h3>Tropical Butterfly Lemonade Refresher</h3>
+            <p>Tropical refresher with lemonade.</p>
+            <span class="price">$5.45</span>
+          </div>
+          <div class="product-card" data-cat="trending">
+            <img
+              src="Trending_ Starbucks Coffee Company/imgi_9_BlendedMatchaLemonadeRefresher.png"
+              alt="Blended Matcha Lemonade Refresher"
+            />
+            <h3>Blended Matcha Lemonade Refresher</h3>
+            <p>Blended matcha refresher.</p>
+            <span class="price">$5.75</span>
+          </div>
+
+          <!-- BAKERY -->
+          <div class="product-card" data-cat="bakery">
+            <img
+              src="Bakery_ Starbucks Coffee Company/imgi_7_SBX20210915_Croissant-onGreen.jpg"
+              alt="Butter Croissant"
+            />
+            <h3>Butter Croissant</h3>
+            <p>Flaky, buttery croissant.</p>
+            <span class="price">$3.75</span>
+          </div>
+          <div class="product-card" data-cat="bakery">
+            <img
+              src="Bakery_ Starbucks Coffee Company/imgi_8_SBX20220607_ChocolateCroissant-onGreen.jpg"
+              alt="Chocolate Croissant"
+            />
+            <h3>Chocolate Croissant</h3>
+            <p>Flaky croissant with chocolate.</p>
+            <span class="price">$4.25</span>
+          </div>
+          <div class="product-card" data-cat="bakery">
+            <img
+              src="Bakery_ Starbucks Coffee Company/imgi_11_BananaWalnutPecanLoafUS.jpg"
+              alt="Banana Walnut Pecan Loaf"
+            />
+            <h3>Banana Walnut Pecan Loaf</h3>
+            <p>Moist banana loaf with nuts.</p>
+            <span class="price">$3.95</span>
+          </div>
+          <div class="product-card" data-cat="bakery">
+            <img
+              src="Bakery_ Starbucks Coffee Company/imgi_13_PumpkinLoaf.jpg"
+              alt="Pumpkin Loaf"
+            />
+            <h3>Pumpkin Loaf</h3>
+            <p>Spiced pumpkin loaf.</p>
+            <span class="price">$3.95</span>
+          </div>
+          <div class="product-card" data-cat="bakery">
+            <img
+              src="Bakery_ Starbucks Coffee Company/imgi_15_BlueberryStreuselMuffinUS.jpg"
+              alt="Blueberry Streusel Muffin"
+            />
+            <h3>Blueberry Streusel Muffin</h3>
+            <p>Blueberry muffin with streusel.</p>
+            <span class="price">$3.45</span>
+          </div>
+
+          <!-- BREAKFAST -->
+          <div class="product-card" data-cat="breakfast">
+            <img
+              src="Breakfast_ Starbucks Coffee Company/imgi_3_SBX20210915_BaconGoudaEggSandwich.jpg"
+              alt="Bacon Gouda Egg Sandwich"
+            />
+            <h3>Bacon Gouda Egg Sandwich</h3>
+            <p>Bacon, gouda &amp; egg on artisan bread.</p>
+            <span class="price">$5.75</span>
+          </div>
+          <div class="product-card" data-cat="breakfast">
+            <img
+              src="Breakfast_ Starbucks Coffee Company/imgi_7_SBX20200225_ImpossibleBreakfastSandwich.jpg"
+              alt="Impossible Breakfast Sandwich"
+            />
+            <h3>Impossible Breakfast Sandwich</h3>
+            <p>Plant-based sausage &amp; egg sandwich.</p>
+            <span class="price">$5.95</span>
+          </div>
+          <div class="product-card" data-cat="breakfast">
+            <img
+              src="Breakfast_ Starbucks Coffee Company/imgi_8_SBX20190814_AvocadoSpread.jpg"
+              alt="Avocado Spread"
+            />
+            <h3>Avocado Spread</h3>
+            <p>Creamy avocado spread.</p>
+            <span class="price">$1.25</span>
+          </div>
+          <div class="product-card" data-cat="breakfast">
+            <img
+              src="Breakfast_ Starbucks Coffee Company/imgi_14_PotatoCheddarChiveBakes.jpg"
+              alt="Potato Cheddar Chive Bakes"
+            />
+            <h3>Potato Cheddar Chive Bakes</h3>
+            <p>Cheesy potato &amp; chive bakes.</p>
+            <span class="price">$4.25</span>
+          </div>
+          <div class="product-card" data-cat="breakfast">
+            <img
+              src="Breakfast_ Starbucks Coffee Company/imgi_15_SBX20230321_Oatmeal_onGreen.jpg"
+              alt="Oatmeal"
+            />
+            <h3>Oatmeal</h3>
+            <p>Classic hearty oatmeal.</p>
+            <span class="price">$3.95</span>
+          </div>
+          <div class="product-card" data-cat="breakfast">
+            <img
+              src="Breakfast_ Starbucks Coffee Company/imgi_18_NewEllenosStrawberryShortcake.jpg"
+              alt="Elleno's Strawberry Shortcake"
+            />
+            <h3>Elleno's Strawberry Shortcake</h3>
+            <p>Greek yogurt with strawberry shortcake.</p>
+            <span class="price">$4.75</span>
+          </div>
+          <div class="product-card" data-cat="breakfast">
+            <img
+              src="Breakfast_ Starbucks Coffee Company/imgi_19_EllenosMuesli.jpg"
+              alt="Elleno's Muesli"
+            />
+            <h3>Elleno's Muesli</h3>
+            <p>Greek yogurt with muesli.</p>
+            <span class="price">$4.75</span>
+          </div>
+
+          <!-- MERCHANDISE (random existing images) -->
+          <div class="product-card" data-cat="merch">
+            <img src="assets/images/Merchandise.jpg" alt="Merchandise" />
+            <h3>Starbucks Tumbler</h3>
+            <p>Reusable travel tumbler.</p>
+            <span class="price">$24.95</span>
+          </div>
+          <div class="product-card" data-cat="merch">
+            <img src="assets/images/CoffeeAtHome.jpg" alt="Coffee at Home" />
+            <h3>Whole Bean Coffee</h3>
+            <p>Take Starbucks home.</p>
+            <span class="price">$14.95</span>
+          </div>
+          <div class="product-card" data-cat="merch">
+            <img
+              src="assets/images/StarbucksIconicSirenCeramicCoffeeMug1.jpg"
+              alt="Starbucks Mug"
+            />
+            <h3>Starbucks Mug</h3>
+            <p>Classic ceramic mug.</p>
+            <span class="price">$19.95</span>
+          </div>
+
+          <!-- READY TO EAT -->
+          <div class="product-card" data-cat="ready">
+            <img src="assets/images/ReadyToEat.jpg" alt="Ready to Eat" />
+            <h3>Snack Box</h3>
+            <p>Assorted ready-to-eat snacks.</p>
+            <span class="price">$6.95</span>
+          </div>
+          <div class="product-card" data-cat="ready">
+            <img src="assets/images/Food.jpg" alt="Food" />
+            <h3>Grab &amp; Go Meal</h3>
+            <p>Fresh grab &amp; go options.</p>
+            <span class="price">$8.95</span>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="footer-container">
+      <div class="footer">
+        <div class="list sublist1">
+          <h2 class="list1h2">About Us</h2>
+          <a href="#">Our company</a>
+          <a href="#">our Coffee</a>
+          <a href="#">stories and news</a>
+          <a href="#">starbucks archive</a>
+          <a href="#">Investor Relations</a>
+          <a href="#">customer service</a>
+        </div>
+        <div class="list sublist2">
+          <h2>Careers</h2>
+          <a href="#">Culture and Values</a>
+          <a href="#">Inclusion, Diversity and Equity</a>
+          <a href="#">College Achievement plan</a>
+          <a href="#">Alumni Community</a>
+          <a href="#">International Careers</a>
+        </div>
+        <div class="list sublist3">
+          <h2>Social Impact</h2>
+          <a href="#">People</a>
+          <a href="#">Planet</a>
+          <a href="#">Environment and social impact Reporting</a>
+        </div>
+        <div class="list sublist4">
+          <h2>For Business Partners</h2>
+          <a href="#">Landlord Support Center</a>
+          <a href="#">Suppliers</a>
+          <a href="#">Corporate Gift Card Sales</a>
+          <a href="#">Office and Foodservice Coffee</a>
+        </div>
+        <div class="list sublist5">
+          <h2>Order and Pick Up</h2>
+          <a href="#">Order on the App</a>
+          <a href="#">order on the web</a>
+          <a href="#">Delivery</a>
+          <a href="#">Order and Pick up options</a>
+          <a href="#">Explore and Final Coffee for Home</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="socialicon">
+      <i class="fa-brands fa-square-instagram"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-pinterest"></i>
+      <i class="fa-brands fa-youtube"></i>
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-spotify"></i>
+    </div>
+    <div class="privacy">
+      <a href="#">privacy Notice</a>
+      <a href="#">Terms of use</a>
+      <a href="#">Do not share my personal information</a>
+      <a href="#">CA supply chain</a>
+      <a href="#">Cookie Preferences</a>
+    </div>
+    <p class="copyright">
+      © <span id="year"></span> Starbucks Coffee Company. All rights reserved
+    </p>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="starbucksjs.js"></script>
+    <script src="menujs.js"></script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Find a Starbucks store near you. Search by city and get directions to local stores."
+    />
+    <link rel="icon" type="image/png" href="assets/images/starbucks-logo.png" />
+    <link rel="shortcut icon" href="assets/images/starbucks-logo.png" type="image/x-icon" />
+
+    <script
+      src="https://kit.fontawesome.com/da68860664.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="starbucks.css" />
+    <link rel="stylesheet" href="store.css" />
+    <title>Store Locator | Starbucks</title>
+  </head>
+  <body>
+    <div class="navbar1">
+      <nav>
+        <img class="star" src="assets/images/starbucks-logo.png" alt="Starbucks logo" />
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="pay.html">Pay</a></li>
+          <li><a href="store.html" class="active">Store</a></li>
+        </ul>
+        <form role="search" aria-label="Site search">
+          <input type="search" placeholder="looking for something..?" />
+          <button type="submit">search</button>
+        </form>
+        <div class="user">
+          <i class="fa-regular fa-user fa-2x"></i>
+        </div>
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <i class="fa-solid fa-bars fa-2x"></i>
+        </button>
+      </nav>
+    </div>
+
+    <section class="store-hero">
+      <h1>Find a Store</h1>
+      <p>Search by city to find Starbucks stores near you.</p>
+    </section>
+
+    <section class="store-locator">
+      <div class="store-search">
+        <label for="citySelect">Select a City</label>
+        <select id="citySelect">
+          <option value="">-- Choose a city --</option>
+          <option value="seattle">Seattle, WA</option>
+          <option value="newyork">New York, NY</option>
+          <option value="chicago">Chicago, IL</option>
+          <option value="austin">Austin, TX</option>
+          <option value="sanfrancisco">San Francisco, CA</option>
+          <option value="miami">Miami, FL</option>
+        </select>
+      </div>
+
+      <div class="store-results" id="storeResults">
+        <p class="store-prompt">
+          👇 Select a city above to see stores near you.
+        </p>
+      </div>
+    </section>
+
+    <div class="line"></div>
+
+    <div class="footer-container">
+      <div class="footer">
+        <div class="list sublist1">
+          <h2 class="list1h2">About Us</h2>
+          <a href="#">Our company</a>
+          <a href="#">our Coffee</a>
+          <a href="#">stories and news</a>
+          <a href="#">starbucks archive</a>
+          <a href="#">Investor Relations</a>
+          <a href="#">customer service</a>
+        </div>
+        <div class="list sublist2">
+          <h2>Careers</h2>
+          <a href="#">Culture and Values</a>
+          <a href="#">Inclusion, Diversity and Equity</a>
+          <a href="#">College Achievement plan</a>
+          <a href="#">Alumni Community</a>
+          <a href="#">International Careers</a>
+        </div>
+        <div class="list sublist3">
+          <h2>Social Impact</h2>
+          <a href="#">People</a>
+          <a href="#">Planet</a>
+          <a href="#">Environment and social impact Reporting</a>
+        </div>
+        <div class="list sublist4">
+          <h2>For Business Partners</h2>
+          <a href="#">Landlord Support Center</a>
+          <a href="#">Suppliers</a>
+          <a href="#">Corporate Gift Card Sales</a>
+          <a href="#">Office and Foodservice Coffee</a>
+        </div>
+        <div class="list sublist5">
+          <h2>Order and Pick Up</h2>
+          <a href="#">Order on the App</a>
+          <a href="#">order on the web</a>
+          <a href="#">Delivery</a>
+          <a href="#">Order and Pick up options</a>
+          <a href="#">Explore and Final Coffee for Home</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="socialicon">
+      <i class="fa-brands fa-square-instagram"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-pinterest"></i>
+      <i class="fa-brands fa-youtube"></i>
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-spotify"></i>
+    </div>
+    <div class="privacy">
+      <a href="#">privacy Notice</a>
+      <a href="#">Terms of use</a>
+      <a href="#">Do not share my personal information</a>
+      <a href="#">CA supply chain</a>
+      <a href="#">Cookie Preferences</a>
+    </div>
+    <p class="copyright">
+      © <span id="year"></span> Starbucks Coffee Company. All rights reserved
+    </p>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="starbucksjs.js"></script>
+    <script src="storejs.js"></script>
+  </body>
+</html>
